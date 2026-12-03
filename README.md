@@ -12,6 +12,8 @@
 - Saravia Huamantica Williams
 - Torres Zegarra Rodrigo Alonso
 
+### Video del proyecto en funcionamiento: https://youtu.be/YxzdyAzQDSk
+
 ## 1. Descripción del proyecto
 
 Sistema de clasificación de variedades de papa mediante inteligencia artificial y visión por computadora. El prototipo permite analizar fotografías y mostrar la variedad estimada junto con su porcentaje de confianza.
